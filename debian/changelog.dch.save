@@ -1,0 +1,11 @@
+gpdb-postgis (2.1.5+yandex1ubuntu1) UNRELEASED; urgency=medium
+
+  * gpdb6-oss_6.8.1+yandex0_amd64.deb
+
+ -- Valeriy Sokolov <sokolval@sandbox-245406250>  Fri, 26 Jun 2020 12:36:11 +0300
+
+gpdb-postgis (2.1.5+yandex1) unstable; urgency=medium
+
+  * Upstream release 2.1.5
+
+ -- Valeriy Sokolov <sokolval@yandex-team.ru>  Mon, 04 Nov 2019 10:00:00 +0300

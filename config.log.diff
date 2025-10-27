@@ -1,0 +1,865 @@
+7c7
+<   $ ./configure --prefix=/usr/local/gpdb --with-pgconfig=/usr/local/gpdb/bin/pg_config --with-raster --without-topology
+---
+>   $ ./configure --with-pgconfig=/usr/local/gpdb/bin/pg_config --with-raster --without-topology --prefix=/usr/local/gpdb
+29a30,32
+> PATH: /usr/local/gpdb/bin
+> PATH: /usr/local/sbin
+> PATH: /usr/local/bin
+34c37,39
+< PATH: /usr/bin/X11
+---
+> PATH: /usr/games
+> PATH: /usr/local/games
+> PATH: /usr/lib/yandex/coverity/bin
+80c85
+< configure:3114: gcc -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:3114: gcc    conftest.c  >&5
+86c91
+< configure:3184: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:3184: gcc -o conftest    conftest.c  >&5
+90c95
+< configure:3240: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:3240: gcc -o conftest    conftest.c  >&5
+96c101
+< configure:3297: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:3297: gcc -c   conftest.c >&5
+100c105
+< configure:3345: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:3345: gcc -c   conftest.c >&5
+104c109
+< configure:3383: gcc -c -g -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:3383: gcc -c -g  conftest.c >&5
+108c113
+< configure:3504: gcc  -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:3504: gcc  -c -g -O2  conftest.c >&5
+126c131
+< configure:4138: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:4138: gcc -c -g -O2  conftest.c >&5
+154c159
+< configure:5073: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:5073: gcc -c -g -O2  conftest.c >&5
+174c179
+< configure:5580: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:5580: gcc -c -g -O2  conftest.c >&5
+178c183
+< configure:5656: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c conftstm.o >&5
+---
+> configure:5656: gcc -o conftest -g -O2   conftest.c conftstm.o >&5
+187c192
+< configure:5974: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:5974: gcc -c -g -O2  conftest.c >&5
+196c201
+< configure:6939: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:6939: gcc -E  conftest.c
+198c203
+< configure:6953: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:6953: gcc -E  conftest.c
+213c218
+< configure:6998: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:6998: gcc -E  conftest.c
+215c220
+< configure:7012: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:7012: gcc -E  conftest.c
+230c235
+< configure:7061: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7061: gcc -c -g -O2  conftest.c >&5
+232c237
+< configure:7134: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:7134: gcc -o conftest -g -O2   conftest.c  >&5
+238c243
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+242c247
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+246c251
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+250c255
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+254c259
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+258c263
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+262c267
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+266c271
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+270c275
+< configure:7158: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7158: gcc -c -g -O2  conftest.c >&5
+274c279
+< configure:7172: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:7172: gcc -c -g -O2  conftest.c >&5
+280c285
+< configure:7721: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -fno-rtti -fno-exceptions conftest.c >&5
+---
+> configure:7721: gcc -c -g -O2  -fno-rtti -fno-exceptions conftest.c >&5
+287c292
+< configure:8129: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -fPIC -DPIC -DPIC conftest.c >&5
+---
+> configure:8129: gcc -c -g -O2  -fPIC -DPIC -DPIC conftest.c >&5
+293c298
+< configure:8239: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -o out/conftest2.o conftest.c >&5
+---
+> configure:8239: gcc -c -g -O2  -o out/conftest2.o conftest.c >&5
+301c306
+< configure:9661: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:9661: gcc -c -g -O2  conftest.c >&5
+307c312
+< configure:10437: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro -Wl,-rpath -Wl,/foo conftest.c  >&5
+---
+> configure:10437: gcc -o conftest -g -O2   -Wl,-rpath -Wl,/foo conftest.c  >&5
+357c362
+< configure:12130: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:12130: gcc -E  conftest.c
+359c364
+< configure:12144: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:12144: gcc -E  conftest.c
+391c396
+< configure:12355: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wall conftest.c >&5
+---
+> configure:12355: gcc -c -g -O2  -Wall conftest.c >&5
+395c400
+< configure:12399: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wmissing-prototypes conftest.c >&5
+---
+> configure:12399: gcc -c -g -O2  -Wmissing-prototypes conftest.c >&5
+399c404
+< configure:12446: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -ffloat-store conftest.c >&5
+---
+> configure:12446: gcc -c -g -O2  -ffloat-store conftest.c >&5
+412,413c417,418
+< configure:12658: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c   >&5
+< /tmp/ccUEQK2y.o: In function `input':
+---
+> configure:12658: gcc -o conftest -g -O2   conftest.c   >&5
+> /var/tmp/ccSVf6mf.o: In function `input':
+415c420
+< /tmp/ccUEQK2y.o: In function `yylex':
+---
+> /var/tmp/ccSVf6mf.o: In function `yylex':
+417c422
+< /tmp/ccUEQK2y.o: In function `main':
+---
+> /var/tmp/ccSVf6mf.o: In function `main':
+2246c2251
+< configure:12658: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lfl  >&5
+---
+> configure:12658: gcc -o conftest -g -O2   conftest.c -lfl  >&5
+2250c2255
+< configure:12691: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lfl  >&5
+---
+> configure:12691: gcc -o conftest -g -O2   conftest.c -lfl  >&5
+2257c2262
+< configure:12755: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:12755: gcc -c -g -O2  conftest.c >&5
+2322c2327
+< configure:12755: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:12755: gcc -E  conftest.c
+2356c2361
+< configure:12768: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:12768: gcc -c -g -O2  conftest.c >&5
+2360c2365
+< configure:12768: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:12768: gcc -E  conftest.c
+2366c2371
+< configure:12783: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:12783: gcc -o conftest -g -O2   conftest.c  >&5
+2370c2375
+< configure:12789: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:12789: gcc -o conftest -g -O2   conftest.c  >&5
+2374c2379
+< configure:12814: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:12814: gcc -o conftest -g -O2   conftest.c  >&5
+2378c2383
+< configure:12864: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:12864: gcc -c -g -O2  conftest.c >&5
+2382c2387
+< configure:12874: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:12874: gcc -c -g -O2  conftest.c >&5
+2407c2412
+< configure:13334: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:13334: gcc -c -g -O2  conftest.c >&5
+2479c2484
+< configure:13334: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:13334: gcc -E  conftest.c
+2521c2526
+< configure:13421: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:13421: gcc -c -g -O2  conftest.c >&5
+2525c2530
+< configure:13421: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:13421: gcc -E  conftest.c
+2531c2536
+< configure:13454: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -liconv   >&5
+---
+> configure:13454: gcc -o conftest -g -O2   conftest.c -liconv   >&5
+2584c2589
+< configure:13495: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lc   >&5
+---
+> configure:13495: gcc -o conftest -g -O2   conftest.c -lc   >&5
+2588,2589c2593,2594
+< configure:13563: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+< /tmp/ccZJXaxG.o: In function `main':
+---
+> configure:13563: gcc -o conftest -g -O2   conftest.c  >&5
+> /var/tmp/ccVmHjIj.o: In function `main':
+2665,2666c2670,2671
+< configure:13563: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+< /tmp/cc1khLrI.o: In function `main':
+---
+> configure:13563: gcc -o conftest -g -O2   conftest.c  >&5
+> /var/tmp/ccXjlGPl.o: In function `main':
+2744c2749
+< configure:13743: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/local/gpdb/include conftest.c >&5
+---
+> configure:13743: gcc -c -g -O2 -I/usr/local/gpdb/include conftest.c >&5
+2754c2759
+< configure:13787: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lpq  -L/usr/local/gpdb/lib/x86_64-linux-gnu -lpq >&5
+---
+> configure:13787: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include   conftest.c -lpq  -L/usr/local/gpdb/lib/x86_64-linux-gnu -lpq >&5
+2769c2774
+< configure:14088: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/include/libxml2 conftest.c >&5
+---
+> configure:14088: gcc -c -g -O2 -I/usr/include/libxml2 conftest.c >&5
+2779c2784
+< configure:14088: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/include/libxml2 conftest.c >&5
+---
+> configure:14088: gcc -c -g -O2 -I/usr/include/libxml2 conftest.c >&5
+2789c2794
+< configure:14088: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/include/libxml2 conftest.c >&5
+---
+> configure:14088: gcc -c -g -O2 -I/usr/include/libxml2 conftest.c >&5
+2799c2804
+< configure:14088: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/include/libxml2 conftest.c >&5
+---
+> configure:14088: gcc -c -g -O2 -I/usr/include/libxml2 conftest.c >&5
+2809c2814
+< configure:14129: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lxml2  -lxml2 >&5
+---
+> configure:14129: gcc -o conftest -g -O2   conftest.c -lxml2  -lxml2 >&5
+2813,2815c2818,2820
+< configure:14193: found /usr/bin/geos-config
+< configure:14205: result: /usr/bin/geos-config
+< configure:14242: result: checking GEOS version... 3.7.0
+---
+> configure:14193: found /usr/local/bin/geos-config
+> configure:14205: result: /usr/local/bin/geos-config
+> configure:14242: result: checking GEOS version... 3.9.1dev
+2817c2822
+< configure:14255: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -I/usr/local/include conftest.c >&5
+---
+> configure:14255: gcc -c -g -O2 -I/usr/local/include conftest.c >&5
+2827c2832
+< configure:14292: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lgeos_c  -L/usr/local/lib >&5
+---
+> configure:14292: gcc -o conftest -g -O2   conftest.c -lgeos_c  -L/usr/local/lib >&5
+2858c2863
+< configure:15559: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  -Wl,-framework -Wl,CoreFoundation >&5
+---
+> configure:15559: gcc -o conftest -g -O2   conftest.c  -Wl,-framework -Wl,CoreFoundation >&5
+2904c2909
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+2916c2921
+< configure:15593: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  -Wl,-framework -Wl,CoreFoundation >&5
+---
+> configure:15593: gcc -o conftest -g -O2   conftest.c  -Wl,-framework -Wl,CoreFoundation >&5
+2962c2967
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+2974c2979
+< configure:15675: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:15675: gcc -o conftest -g -O2   conftest.c  >&5
+2982c2987
+< configure:16634: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security  conftest.c >&5
+---
+> configure:16634: gcc -c -g -O2  conftest.c >&5
+2985c2990
+< configure:16676: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security  -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c  >&5
+---
+> configure:16676: gcc -o conftest -g -O2   conftest.c  >&5
+2990c2995
+< configure:16733: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lproj   >&5
+---
+> configure:16733: gcc -o conftest -g -O2   conftest.c -lproj   >&5
+2994c2999
+< configure:16794: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security  conftest.c >&5
+---
+> configure:16794: gcc -c -g -O2  conftest.c >&5
+3040c3045
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3129c3134
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3141c3146
+< configure:16799: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security  conftest.c >&5
+---
+> configure:16799: gcc -c -g -O2  conftest.c >&5
+3187c3192
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3276c3281
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3288c3293
+< configure:16838: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -ljson-c   >&5
+---
+> configure:16838: gcc -o conftest -g -O2   conftest.c -ljson-c   >&5
+3334c3339
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3358c3363
+< configure:16878: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -ljson   >&5
+---
+> configure:16878: gcc -o conftest -g -O2   conftest.c -ljson   >&5
+3404c3409
+< | #define POSTGIS_GEOS_VERSION 37
+---
+> | #define POSTGIS_GEOS_VERSION 39
+3434c3439
+< configure:17039: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c >&5
+---
+> configure:17039: gcc -c -g -O2  conftest.c >&5
+3438c3443
+< configure:17039: gcc -E -Wdate-time -D_FORTIFY_SOURCE=2 conftest.c
+---
+> configure:17039: gcc -E  conftest.c
+3444c3449
+< configure:17076: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -lprotobuf-c conftest.c -lprotobuf-c   >&5
+---
+> configure:17076: gcc -o conftest -g -O2  -lprotobuf-c conftest.c -lprotobuf-c   >&5
+3448c3453
+< configure:17127: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -lprotobuf-c conftest.c -lprotobuf-c  -lprotobuf-c  >&5
+---
+> configure:17127: gcc -o conftest -g -O2  -lprotobuf-c conftest.c -lprotobuf-c  -lprotobuf-c  >&5
+3452c3457
+< configure:17177: gcc -o conftest -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -lprotobuf-c conftest.c -lprotobuf-c  >&5
+---
+> configure:17177: gcc -o conftest -g -O2  -lprotobuf-c conftest.c -lprotobuf-c  >&5
+3459c3464
+< configure:17239: result: Cannot find protoc-c protobuf compiler on the PATH: /usr/sbin:/usr/bin:/sbin:/bin:/usr/bin/X11
+---
+> configure:17239: result: Cannot find protoc-c protobuf compiler on the PATH: /usr/local/gpdb/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/yandex/coverity/bin
+3461c3466
+< configure:17748: gcc -c -g -O2 -fstack-protector-strong -Wformat -Werror=format-security  conftest.c >&5
+---
+> configure:17748: gcc -c -g -O2  conftest.c >&5
+3473,3474c3478,3479
+< configure:17949: found /usr/bin/gdal-config
+< configure:17961: result: /usr/bin/gdal-config
+---
+> configure:17949: found /usr/local/bin/gdal-config
+> configure:17961: result: /usr/local/bin/gdal-config
+3476c3481
+< configure:17984: result: 1.11.3
+---
+> configure:17984: result: 2.1.1
+3480c3485
+< configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/include/gdal conftest.c >&5
+---
+> configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/local/include conftest.c >&5
+3484c3489
+< configure:18025: gcc -E -I/usr/include/gdal conftest.c
+---
+> configure:18025: gcc -E -I/usr/local/include conftest.c
+3490c3495
+< configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/include/gdal conftest.c >&5
+---
+> configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/local/include conftest.c >&5
+3494c3499
+< configure:18025: gcc -E -I/usr/include/gdal conftest.c
+---
+> configure:18025: gcc -E -I/usr/local/include conftest.c
+3500c3505
+< configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/include/gdal conftest.c >&5
+---
+> configure:18025: gcc -c -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/local/include conftest.c >&5
+3504c3509
+< configure:18025: gcc -E -I/usr/include/gdal conftest.c
+---
+> configure:18025: gcc -E -I/usr/local/include conftest.c
+3510,3721c3515,3612
+< configure:18069: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/include/gdal -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -L/usr/lib -lgdal >&5
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_slist_free_all@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_setopt@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_slist_append@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_add_handle@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_global_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_getinfo@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_remove_handle@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_global_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_info_read@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_perform@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_fdset@CURL_OPENSSL_3'
+< collect2: error: ld returned 1 exit status
+< configure:18069: $? = 1
+< configure: failed program was:
+< | /* confdefs.h */
+< | #define PACKAGE_NAME ""
+< | #define PACKAGE_TARNAME ""
+< | #define PACKAGE_VERSION ""
+< | #define PACKAGE_STRING ""
+< | #define PACKAGE_BUGREPORT ""
+< | #define PACKAGE_URL ""
+< | #define STDC_HEADERS 1
+< | #define HAVE_SYS_TYPES_H 1
+< | #define HAVE_SYS_STAT_H 1
+< | #define HAVE_STDLIB_H 1
+< | #define HAVE_STRING_H 1
+< | #define HAVE_MEMORY_H 1
+< | #define HAVE_STRINGS_H 1
+< | #define HAVE_INTTYPES_H 1
+< | #define HAVE_STDINT_H 1
+< | #define HAVE_UNISTD_H 1
+< | #define HAVE_DLFCN_H 1
+< | #define LT_OBJDIR ".libs/"
+< | #define POSTGIS_MAJOR_VERSION "2"
+< | #define POSTGIS_MINOR_VERSION "5"
+< | #define POSTGIS_MICRO_VERSION "4"
+< | #define YYTEXT_POINTER 1
+< | #define HAVE_IEEEFP_H 0
+< | #define HAVE_TERMIOS_H 1
+< | #define HAVE_VASPRINTF 1
+< | #define HAVE_ASPRINTF 1
+< | #define HAVE_FSEEKO 1
+< | #define HAVE_ISFINITE 1
+< | #define HAVE_GNU_ISFINITE 1
+< | #define HAVE_ICONV 1
+< | #define PGSQL_LOCALEDIR "/usr/local/gpdb/share/locale"
+< | #define HAVE_LIBPQ 1
+< | #define POSTGIS_PGSQL_VERSION 94
+< | #define HAVE_LIBXML_TREE_H 1
+< | #define HAVE_LIBXML_PARSER_H 1
+< | #define HAVE_LIBXML_XPATH_H 1
+< | #define HAVE_LIBXML_XPATHINTERNALS_H 1
+< | #define HAVE_LIBXML2 1
+< | #define POSTGIS_LIBXML2_VERSION "2.9.3"
+< | #define HAVE_LIBGEOS_C 1
+< | #define POSTGIS_GEOS_VERSION 37
+< | #define ENABLE_NLS 1
+< | #define HAVE_GETTEXT 1
+< | #define HAVE_DCGETTEXT 1
+< | #define POSTGIS_PROJ_VERSION 49
+< | #define HAVE_LIBPROJ 1
+< | #define HAVE_LIBPROTOBUF_C 1
+< | #define HAVE_PROTOBUF_C_VERSION 1
+< | #define PARANOIA_LEVEL 0
+< | #define NDEBUG 0
+< | #define POSTGIS_VERSION "2.5 USE_GEOS=1 USE_PROJ=1 USE_STATS=1"
+< | #define POSTGIS_LIB_VERSION "2.5.4"
+< | #define POSTGIS_BUILD_DATE "2022-08-12 09:38:32"
+< | #define POSTGIS_SCRIPTS_VERSION "2.5.4"
+< | #define POSTGIS_AUTOCACHE_BBOX 1
+< | #define POSTGIS_USE_STATS 1
+< | #define PCRE_VERSION 
+< | #define POSTGIS_RASTER_MAJOR_VERSION "0"
+< | #define POSTGIS_RASTER_MINOR_VERSION "1"
+< | #define POSTGIS_RASTER_MICRO_VERSION "6d"
+< | #define POSTGIS_RASTER_VERSION "0.1"
+< | #define POSTGIS_RASTER_LIB_VERSION "0.1.6d"
+< | #define POSTGIS_RASTER_BUILD_DATE "2022-08-12 09:38:32"
+< | #define POSTGIS_RASTER_SCRIPTS_VERSION "0.1.6d"
+< | #define POSTGIS_RASTER_WARN_ON_TRUNCATION 0
+< | #define POSTGIS_GDAL_VERSION 111
+< | #define HAVE_GDAL_H 1
+< | #define HAVE_OGR_API_H 1
+< | #define HAVE_CPL_CONV_H 1
+< | /* end confdefs.h.  */
+< | 
+< | /* Override any GCC internal prototype to avoid an error.
+< |    Use char because int might match the return type of a GCC
+< |    builtin and then its argument prototype would still apply.  */
+< | #ifdef __cplusplus
+< | extern "C"
+< | #endif
+< | char GDALAllRegister ();
+< | int
+< | main ()
+< | {
+< | return GDALAllRegister ();
+< |   ;
+< |   return 0;
+< | }
+< configure:18069: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/include/gdal -Wl,-Bsymbolic-functions -Wl,-z,relro conftest.c -lgdal  -L/usr/lib -lgdal >&5
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_slist_free_all@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_setopt@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_slist_append@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_add_handle@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_global_cleanup@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_easy_getinfo@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_remove_handle@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_global_init@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_info_read@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_perform@CURL_OPENSSL_3'
+< //usr/local/lib/x86_64-linux-gnu/libxerces-c-3.1.so: undefined reference to `curl_multi_fdset@CURL_OPENSSL_3'
+< collect2: error: ld returned 1 exit status
+< configure:18069: $? = 1
+< configure: failed program was:
+< | /* confdefs.h */
+< | #define PACKAGE_NAME ""
+< | #define PACKAGE_TARNAME ""
+< | #define PACKAGE_VERSION ""
+< | #define PACKAGE_STRING ""
+< | #define PACKAGE_BUGREPORT ""
+< | #define PACKAGE_URL ""
+< | #define STDC_HEADERS 1
+< | #define HAVE_SYS_TYPES_H 1
+< | #define HAVE_SYS_STAT_H 1
+< | #define HAVE_STDLIB_H 1
+< | #define HAVE_STRING_H 1
+< | #define HAVE_MEMORY_H 1
+< | #define HAVE_STRINGS_H 1
+< | #define HAVE_INTTYPES_H 1
+< | #define HAVE_STDINT_H 1
+< | #define HAVE_UNISTD_H 1
+< | #define HAVE_DLFCN_H 1
+< | #define LT_OBJDIR ".libs/"
+< | #define POSTGIS_MAJOR_VERSION "2"
+< | #define POSTGIS_MINOR_VERSION "5"
+< | #define POSTGIS_MICRO_VERSION "4"
+< | #define YYTEXT_POINTER 1
+< | #define HAVE_IEEEFP_H 0
+< | #define HAVE_TERMIOS_H 1
+< | #define HAVE_VASPRINTF 1
+< | #define HAVE_ASPRINTF 1
+< | #define HAVE_FSEEKO 1
+< | #define HAVE_ISFINITE 1
+< | #define HAVE_GNU_ISFINITE 1
+< | #define HAVE_ICONV 1
+< | #define PGSQL_LOCALEDIR "/usr/local/gpdb/share/locale"
+< | #define HAVE_LIBPQ 1
+< | #define POSTGIS_PGSQL_VERSION 94
+< | #define HAVE_LIBXML_TREE_H 1
+< | #define HAVE_LIBXML_PARSER_H 1
+< | #define HAVE_LIBXML_XPATH_H 1
+< | #define HAVE_LIBXML_XPATHINTERNALS_H 1
+< | #define HAVE_LIBXML2 1
+< | #define POSTGIS_LIBXML2_VERSION "2.9.3"
+< | #define HAVE_LIBGEOS_C 1
+< | #define POSTGIS_GEOS_VERSION 37
+< | #define ENABLE_NLS 1
+< | #define HAVE_GETTEXT 1
+< | #define HAVE_DCGETTEXT 1
+< | #define POSTGIS_PROJ_VERSION 49
+< | #define HAVE_LIBPROJ 1
+< | #define HAVE_LIBPROTOBUF_C 1
+< | #define HAVE_PROTOBUF_C_VERSION 1
+< | #define PARANOIA_LEVEL 0
+< | #define NDEBUG 0
+< | #define POSTGIS_VERSION "2.5 USE_GEOS=1 USE_PROJ=1 USE_STATS=1"
+< | #define POSTGIS_LIB_VERSION "2.5.4"
+< | #define POSTGIS_BUILD_DATE "2022-08-12 09:38:32"
+< | #define POSTGIS_SCRIPTS_VERSION "2.5.4"
+< | #define POSTGIS_AUTOCACHE_BBOX 1
+< | #define POSTGIS_USE_STATS 1
+< | #define PCRE_VERSION 
+< | #define POSTGIS_RASTER_MAJOR_VERSION "0"
+< | #define POSTGIS_RASTER_MINOR_VERSION "1"
+< | #define POSTGIS_RASTER_MICRO_VERSION "6d"
+< | #define POSTGIS_RASTER_VERSION "0.1"
+< | #define POSTGIS_RASTER_LIB_VERSION "0.1.6d"
+< | #define POSTGIS_RASTER_BUILD_DATE "2022-08-12 09:38:32"
+< | #define POSTGIS_RASTER_SCRIPTS_VERSION "0.1.6d"
+< | #define POSTGIS_RASTER_WARN_ON_TRUNCATION 0
+< | #define POSTGIS_GDAL_VERSION 111
+< | #define HAVE_GDAL_H 1
+< | #define HAVE_OGR_API_H 1
+< | #define HAVE_CPL_CONV_H 1
+< | /* end confdefs.h.  */
+< | 
+< | /* Override any GCC internal prototype to avoid an error.
+< |    Use char because int might match the return type of a GCC
+< |    builtin and then its argument prototype would still apply.  */
+< | #ifdef __cplusplus
+< | extern "C"
+< | #endif
+< | char GDALAllRegister ();
+< | int
+< | main ()
+< | {
+< | return GDALAllRegister ();
+< |   ;
+< |   return 0;
+< | }
+< configure:18086: result: no
+< configure:18093: error: could not find GDAL
+---
+> configure:18069: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/local/include  conftest.c -L/usr/local/lib -lgdal >&5
+> configure:18069: $? = 0
+> configure:18086: result: none required
+> configure:18099: checking for library containing OGRRegisterAll
+> configure:18130: gcc -o conftest -Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include -I/usr/local/include  conftest.c -L/usr/local/lib -lgdal >&5
+> configure:18130: $? = 0
+> configure:18147: result: none required
+> configure:18339: creating ./config.status
+> 
+> ## ---------------------- ##
+> ## Running config.status. ##
+> ## ---------------------- ##
+> 
+> This file was extended by config.status, which was
+> generated by GNU Autoconf 2.69.  Invocation command line was
+> 
+>   CONFIG_FILES    = 
+>   CONFIG_HEADERS  = 
+>   CONFIG_LINKS    = 
+>   CONFIG_COMMANDS = 
+>   $ ./config.status 
+> 
+> on gp-oss-xenial.sas.yp-c.yandex.net
+> 
+> config.status:1272: creating GNUmakefile
+> config.status:1272: creating extensions/Makefile
+> config.status:1272: creating extensions/postgis/Makefile
+> config.status:1272: creating extensions/postgis_sfcgal/Makefile
+> config.status:1272: creating extensions/postgis_topology/Makefile
+> config.status:1272: creating extensions/postgis_tiger_geocoder/Makefile
+> config.status:1272: creating extensions/address_standardizer/Makefile
+> config.status:1272: creating liblwgeom/Makefile
+> config.status:1272: creating liblwgeom/cunit/Makefile
+> config.status:1272: creating liblwgeom/liblwgeom.h
+> config.status:1272: creating libpgcommon/Makefile
+> config.status:1272: creating libpgcommon/cunit/Makefile
+> config.status:1272: creating postgis/Makefile
+> config.status:1272: creating postgis/sqldefines.h
+> config.status:1272: creating loader/Makefile
+> config.status:1272: creating loader/cunit/Makefile
+> config.status:1272: creating topology/Makefile
+> config.status:1272: creating topology/test/Makefile
+> config.status:1272: creating regress/Makefile
+> config.status:1272: creating doc/Makefile
+> config.status:1272: creating doc/Makefile.comments
+> config.status:1272: creating doc/html/image_src/Makefile
+> config.status:1272: creating utils/Makefile
+> config.status:1272: creating raster/Makefile
+> config.status:1272: creating raster/rt_core/Makefile
+> config.status:1272: creating raster/rt_pg/Makefile
+> config.status:1272: creating raster/loader/Makefile
+> config.status:1272: creating raster/test/Makefile
+> config.status:1272: creating raster/test/cunit/Makefile
+> config.status:1272: creating raster/test/regress/Makefile
+> config.status:1272: creating raster/scripts/Makefile
+> config.status:1272: creating raster/scripts/python/Makefile
+> config.status:1272: creating postgis_config.h
+> config.status:1272: creating raster/raster_config.h
+> config.status:1467: executing libtool commands
+> config.status:1467: executing po-directories commands
+> configure:20501: result: 
+> configure:20503: result:   PostGIS is now configured for x86_64-pc-linux-gnu
+> configure:20505: result: 
+> configure:20507: result:  -------------- Compiler Info ------------- 
+> configure:20509: result:   C compiler:           gcc -g -O2
+> configure:20511: result:   SQL preprocessor:     /usr/bin/cpp -traditional-cpp -w -P
+> configure:20513: result: 
+> configure:20515: result:  -------------- Additional Info ------------- 
+> configure:20521: result:   Interrupt Tests:   DISABLED use: --with-interrupt-tests to enable
+> configure:20524: result: 
+> configure:20526: result:  -------------- Dependencies -------------- 
+> configure:20528: result:   GEOS config:          /usr/local/bin/geos-config
+> configure:20530: result:   GEOS version:         3.9.1dev
+> configure:20533: result:   GDAL config:          /usr/local/bin/gdal-config
+> configure:20535: result:   GDAL version:         2.1.1
+> configure:20545: result:   PostgreSQL config:    /usr/local/gpdb/bin/pg_config
+> configure:20547: result:   PostgreSQL version:   PostgreSQL 9.4.26
+> configure:20553: result:   PROJ4 version:        49
+> configure:20555: result:   Libxml2 config:       /usr/bin/xml2-config
+> configure:20557: result:   Libxml2 version:      2.9.3
+> configure:20559: result:   JSON-C support:       no
+> configure:20562: result:   protobuf-c support:   no
+> configure:20569: result:   PCRE support:         yes
+> configure:20571: result:   Perl:                 /usr/bin/perl
+> configure:20573: result: 
+> configure:20575: result:  --------------- Extensions --------------- 
+> configure:20578: result:   PostGIS Raster:       enabled
+> configure:20589: result:   PostGIS Topology:     disabled
+> configure:20596: result:   SFCGAL support:       disabled
+> configure:20601: result:   Address Standardizer support:       enabled
+> configure:20607: result: 
+> configure:20609: result:  -------- Documentation Generation -------- 
+> configure:20611: result:   xsltproc:             
+> configure:20613: result:   xsl style sheets:     
+> configure:20615: result:   dblatex:              
+> configure:20617: result:   convert:              
+> configure:20619: result:   mathml2.dtd:          http://www.w3.org/Math/DTD/mathml2/mathml2.dtd
+> configure:20621: result: 
+3734,3737c3625,3628
+< ac_cv_env_CFLAGS_set=set
+< ac_cv_env_CFLAGS_value='-g -O2 -fstack-protector-strong -Wformat -Werror=format-security'
+< ac_cv_env_CPPFLAGS_set=set
+< ac_cv_env_CPPFLAGS_value='-Wdate-time -D_FORTIFY_SOURCE=2'
+---
+> ac_cv_env_CFLAGS_set=
+> ac_cv_env_CFLAGS_value=
+> ac_cv_env_CPPFLAGS_set=
+> ac_cv_env_CPPFLAGS_value=
+3740,3741c3631,3632
+< ac_cv_env_LDFLAGS_set=set
+< ac_cv_env_LDFLAGS_value='-Wl,-Bsymbolic-functions -Wl,-z,relro'
+---
+> ac_cv_env_LDFLAGS_set=
+> ac_cv_env_LDFLAGS_value=
+3822,3823c3713,3714
+< ac_cv_path_GDAL_CONFIG=/usr/bin/gdal-config
+< ac_cv_path_GEOSCONFIG=/usr/bin/geos-config
+---
+> ac_cv_path_GDAL_CONFIG=/usr/local/bin/gdal-config
+> ac_cv_path_GEOSCONFIG=/usr/local/bin/geos-config
+3852c3743,3744
+< ac_cv_search_GDALAllRegister=no
+---
+> ac_cv_search_GDALAllRegister='none required'
+> ac_cv_search_OGRRegisterAll='none required'
+3903c3795
+< CFLAGS='-Wall -Wmissing-prototypes -Wpointer-arith -Wendif-labels -Wmissing-format-attribute -Wformat-security -fno-strict-aliasing -fwrapv -fexcess-precision=standard -fno-aggressive-loop-optimizations -Wno-unused-but-set-variable -Wno-address -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -std=gnu99 -Werror=uninitialized -Werror=implicit-function-declaration -I/usr/local/gpdb/include'
+---
+> CFLAGS='-g -O2'
+3906c3798
+< CPPFLAGS='-I/usr/include/gdal'
+---
+> CPPFLAGS=' -I/usr/local/include   -I/usr/include/libxml2    '
+3910c3802
+< DEFS=''
+---
+> DEFS='-DHAVE_CONFIG_H'
+3923,3924c3815,3816
+< GDAL_CONFIG='/usr/bin/gdal-config'
+< GEOSCONFIG='/usr/bin/geos-config'
+---
+> GDAL_CONFIG='/usr/local/bin/gdal-config'
+> GEOSCONFIG='/usr/local/bin/geos-config'
+3927c3819
+< GEOS_NUMERIC_VERSION='30700'
+---
+> GEOS_NUMERIC_VERSION='30901'
+3961c3853
+< LDFLAGS='-Wl,-Bsymbolic-functions -Wl,-z,relro'
+---
+> LDFLAGS=''
+3965c3857
+< LIBGDAL_CFLAGS='-I/usr/include/gdal'
+---
+> LIBGDAL_CFLAGS='-I/usr/local/include'
+3967c3859
+< LIBGDAL_LDFLAGS='-L/usr/lib -lgdal'
+---
+> LIBGDAL_LDFLAGS='-L/usr/local/lib -lgdal'
+3975c3867
+< LIBS='-L/usr/lib -lgdal'
+---
+> LIBS='-lprotobuf-c '
+4024,4026c3916,3918
+< POSTGIS_BUILD_DATE='2022-08-12 09:38:32'
+< POSTGIS_GDAL_VERSION='111'
+< POSTGIS_GEOS_VERSION='37'
+---
+> POSTGIS_BUILD_DATE='2022-09-19 15:21:28'
+> POSTGIS_GDAL_VERSION='21'
+> POSTGIS_GEOS_VERSION='39'
+4034c3926
+< POSTGIS_RASTER_BUILD_DATE='2022-08-12 09:38:32'
+---
+> POSTGIS_RASTER_BUILD_DATE='2022-09-19 15:21:28'
+4055,4058c3947,3950
+< RT_CORE_LIB=''
+< RT_LOADER=''
+< RT_PG_LIB=''
+< RT_POSTGIS_SQL=''
+---
+> RT_CORE_LIB='corelib'
+> RT_LOADER='rtloader'
+> RT_PG_LIB='pglib'
+> RT_POSTGIS_SQL='rtpostgis.sql'
+4068c3960
+< SHLIB_LINK=' -L/usr/local/lib  -lgeos_c -lproj  -lprotobuf-c -lxml2   -Wl,--exclude-libs,ALL -Wl,-Bsymbolic-functions -Wl,-z,relro'
+---
+> SHLIB_LINK=' -L/usr/local/lib  -lgeos_c -lproj  -lprotobuf-c -lxml2   -Wl,--exclude-libs,ALL '
+4099c3991
+< exec_prefix='NONE'
+---
+> exec_prefix='${prefix}'
+4169c4061
+< #define POSTGIS_GEOS_VERSION 37
+---
+> #define POSTGIS_GEOS_VERSION 39
+4181c4073
+< #define POSTGIS_BUILD_DATE "2022-08-12 09:38:32"
+---
+> #define POSTGIS_BUILD_DATE "2022-09-19 15:21:28"
+4191c4083
+< #define POSTGIS_RASTER_BUILD_DATE "2022-08-12 09:38:32"
+---
+> #define POSTGIS_RASTER_BUILD_DATE "2022-09-19 15:21:28"
+4194c4086
+< #define POSTGIS_GDAL_VERSION 111
+---
+> #define POSTGIS_GDAL_VERSION 21
+4199c4091
+< configure: exit 1
+---
+> configure: exit 0

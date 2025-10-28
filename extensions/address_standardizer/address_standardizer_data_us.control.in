@@ -2,3 +2,4 @@
 comment = 'Address Standardizer US dataset example'
 default_version = '@EXTVERSION@'
 relocatable = true
+trusted = true
